@@ -1,6 +1,6 @@
 # Résidence Taza
 
-[Visiter le site](https://residence-taza-visite-3d.ivoryseal258.chatgpt.site/) · [Continuer dans Codex](HANDOFF.md) · [Guide de développement](AGENTS.md)
+[Visiter le site](https://lakradssiayoub-ux.github.io/residence-taza/) · [Continuer dans Codex](HANDOFF.md) · [Guide de développement](AGENTS.md)
 
 Site immobilier en français avec catalogue de 45 appartements, plans par étage et trois visites 3D du GH 2 de 49,53 m², 67,17 m² et 103,73 m².
 
@@ -8,7 +8,7 @@ Site immobilier en français avec catalogue de 45 appartements, plans par étage
 
 ## Reprendre le projet
 
-Pour gérer votre propre version du site, créez un fork dans votre compte GitHub, ouvrez ce fork dans Codex et utilisez [le message de démarrage](HANDOFF.md). Les nouveaux déploiements du fork sont indépendants de la démonstration ci-dessus.
+Pour gérer votre propre version du site, créez un fork dans votre compte GitHub, ouvrez ce fork dans Codex et utilisez [le message de démarrage](HANDOFF.md). Les nouveaux déploiements du fork sont indépendants du site original hébergé sur ChatGPT Sites.
 
 ## Aperçu local
 
