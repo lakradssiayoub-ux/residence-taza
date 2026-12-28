@@ -1,0 +1,15 @@
+{
+  "name": "residence-taza",
+  "private": true,
+  "scripts": {
+    "assets": "node src/images.cjs && node src/finish.cjs",
+    "build": "node src/bake.mjs && esbuild src/tour.js --bundle --minify --outfile=dist/tour.js",
+    "test": "node --check dist/app.js && node --check dist/tour.js && node check.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "fflate": "0.8.4",
+    "sharp": "0.35.6",
+    "three": "0.174.0"
+  }
+}

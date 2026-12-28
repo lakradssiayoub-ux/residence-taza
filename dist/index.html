@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Résidence Taza — Visite 3D & plans</title>
+<meta name="description" content="Explorez la résidence du lot 123 au lotissement Taza. Visite 3D, plans des 45 appartements et perspectives par Archi Marmar.">
+<meta name="theme-color" content="#0e1621">
+<link rel="preload" as="image" href="img/32.webp">
+<link rel="preload" href="fonts/title.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<svg class="library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol viewBox="0 0 48 48" id="mark"><g stroke-width="1.55"><path d="M2 43V18L18 9v34M8 43V21l5-3v25M18 9l10-6v40M28 12l17 10v21M34 22l5 3v18M1 43h46"/></g></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.5-8 12-8 12s-8-6.5-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M4 3h4l2 5-2.4 2.3a16 16 0 0 0 6.1 6.1L16 14l5 2v4a2 2 0 0 1-2 2C10 21 3 14 2 5a2 2 0 0 1 2-2Z"/></symbol>
+<symbol id="plan" viewBox="0 0 24 24"><path d="M3 10V3h18v18H3v-6m8-12v8H3m8 5v5m10-9h-5V8"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4q0-1 1-.5l13 8q.8.5 0 1l-13 8Q6 21 6 20Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+<symbol id="cube" viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7L12 2ZM3 7l9 5 9-5m-9 5v10"/></symbol>
+</defs></svg>
+<main>
+<section id="residence">
+<div id="stage">
+<div id="exterior"><img class="scene active" src="img/32.webp" alt="Les trois immeubles du lot 123 au soleil couchant" fetchpriority="high"></div>
+<div id="light" aria-hidden="true"><svg viewBox="0 0 670 377" preserveAspectRatio="none"><path class="lit" d="M106 195 182 190 274 193V226L182 225 106 228Z"/></svg></div>
+<div id="shade"></div>
+<div id="hero">
+<header>
+<a href="#residence" class="brand"><svg><use href="#mark"/></svg>TAZA</a>
+<nav><a class="selected" href="#residence">La résidence</a><a href="#appartements">Appartements</a><button data-tour>Visite 3D</button><a href="#galerie">Galerie</a></nav>
+<a class="pill outline contact" href="#contact"><svg><use href="#phone"/></svg>Nous contacter</a>
+<button id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+<div class="intro">
+<div class="eyebrow"><svg><use href="#pin"/></svg>Lotissement Taza <i></i> Lot n° 123</div>
+<h1>Résidence <em>Taza</em></h1>
+<p>45 appartements de 49,53 à 103,73 m²</p>
+<div class="actions"><button class="pill gold" data-tour><svg><use href="#play"/></svg>Lancer la visite 3D</button><a href="#appartements" class="pill outline"><svg><use href="#plan"/></svg>Voir les plans</a></div>
+</div>
+<div class="slider"><button class="round" id="left" aria-label="Image précédente"><svg><use href="#prev"/></svg></button><button class="round" id="right" aria-label="Image suivante"><svg><use href="#next"/></svg></button><div class="count"><span id="counter">01</span><b><i></i></b>05</div></div>
+<button id="scroll"><span class="mouse"></span>Défiler pour explorer</button>
+<div class="thumbs"></div>
+</div>
+<div id="waiting" role="status" hidden>Préparation de la visite 3D…</div><div id="tour" inert>
+<div class="tourhead"><a class="brand" href="#residence"><svg><use href="#mark"/></svg>TAZA</a><button class="round quit" aria-label="Quitter la visite"><svg><use href="#close"/></svg></button></div>
+<div id="modelInfo"><div class="eyebrow">Immeuble GH 2</div><h2></h2><p></p><div class="choices"></div><button class="gold pill enter"><svg><use href="#play"/></svg>Entrer dans le logement</button><small>Aménagement 3D indicatif</small></div>
+<div class="caption"><div class="eyebrow"></div><h2></h2></div>
+<div class="panel">
+<div class="transport"><button id="back" aria-label="Étape précédente"><svg><use href="#prev"/></svg></button><button class="round" id="toggle" aria-label="Lecture"><svg><use href="#play"/></svg></button><button id="forward" aria-label="Étape suivante"><svg><use href="#next"/></svg></button></div>
+<input type="range" min="0" max="1000" value="0" aria-label="Progression de la visite"><button id="overview" aria-label="Vue 3D" title="Vue 3D"><svg><use href="#cube"/></svg></button><button id="blueprint" aria-label="Voir le plan" title="Voir le plan"><svg><use href="#plan"/></svg></button><button id="full" aria-label="Plein écran" title="Plein écran"><svg><use href="#expand"/></svg></button>
+</div></div>
+</div>
+</section>
+<section id="appartements" class="page">
+<div class="eyebrow">Lot n° 123 <i></i> Résidence R+3</div>
+<h2>Les <em>appartements</em></h2>
+<div class="grid">
+<div class="details"><p>Trois immeubles entourent deux piscines de 12 mètres. Les 45 appartements se répartissent sur quatre niveaux, avec un parking en sous-sol.</p>
+<div class="filters"><div id="blocks"></div><select id="floor" aria-label="Niveau"><option>Rez-de-chaussée</option><option selected>1er étage</option><option>2e étage</option><option>3e étage</option></select></div>
+<div id="list"></div>
+<div class="legend"></div><button class="pill dark" id="visitSelected"><svg><use href="#cube"/></svg>Visiter en 3D</button>
+</div>
+<div class="drawing"><button id="zoomPlan" aria-label="Agrandir le plan"><img width="1380" height="1720" decoding="async" loading="lazy" id="drawing" alt="Plan d’étage"><svg id="zone" viewBox="0 0 400 500" preserveAspectRatio="none" aria-hidden="true"><polygon/></svg><span class="round"><svg><use href="#expand"/></svg></span></button><button class="general"><svg><use href="#plan"/></svg>Plan d’ensemble</button></div>
+</div>
+</section>
+<section class="page" id="galerie"><div class="eyebrow">Perspectives extérieures</div><h2>De jour <em>comme de nuit</em></h2><div class="photos"></div></section>
+<footer id="contact"><a class="brand" href="#residence"><svg><use href="#mark"/></svg>TAZA</a><div><div class="eyebrow">Cabinet d’architecture</div><p>Archi Marmar<br>Khalil Marmar, architecte</p></div><div><div class="eyebrow">Contact</div><p><a href="tel:0600429255">06 00 42 92 55</a><br><a href="mailto:archimarmar@gmail.com">archimarmar@gmail.com</a></p></div><a href="#residence">Retour en haut</a></footer>
+</main>
+<dialog><div class="viewer"><img alt=""></div><div class="tools"><button class="round prev" aria-label="Précédente"><svg><use href="#prev"/></svg></button><span></span><button class="round next" aria-label="Suivante"><svg><use href="#next"/></svg></button></div><button aria-label="Fermer" class="round close"><svg><use href="#close"/></svg></button></dialog>
+</body></html>
